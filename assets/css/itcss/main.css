@@ -1,0 +1,12 @@
+/* ITCSS — MAIN
+   Import order (from generic to specific)
+*/
+@import url("./settings.css");
+@import url("./tools.css");
+@import url("./generic.css");
+@import url("./elements.css");
+@import url("./objects.css");
+@import url("./components.css");
+@import url("./utilities.css");
+
+/* Nota: mantén este orden. Las hojas posteriores pueden sobrescribir las anteriores. */

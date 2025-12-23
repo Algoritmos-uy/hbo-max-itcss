@@ -1,0 +1,69 @@
+/* ITCSS — UTILITIES
+   Helpers and utility classes (atomic helpers)
+*/
+
+.text--small {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+/* Small responsive utilities from original global rules */
+@media screen and (max-width: 480px) {
+    .login__title {
+        display: none;
+    }
+
+    section {
+        scroll-margin-top: 120px;
+    }
+
+    .menu {
+        padding: 32px 24px;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .menu__logo {
+        max-width: 100px;
+    }
+
+    .menu__item--button {
+        margin: 0;
+    }
+
+    /* Ajustes para que los enlaces del menú no se desborden en pantallas muy pequeñas */
+    .menu > div {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+        width: 100%;
+    }
+
+    .menu__item,
+    .menu__item--button,
+    .menu .button {
+        display: inline-block;
+        width: 100%;
+        max-width: 320px;
+        box-sizing: border-box;
+        text-align: center;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* Reducir padding del botón en pantallas pequeñas para evitar overflow */
+    .menu .button {
+        padding: 12px 20px;
+    }
+
+    /* En móviles, dejar espacio superior suficiente para el menú fijo */
+    body {
+        padding-top: 160px;
+    }
+
+    .footer__link {
+        display: block;
+        margin-bottom: 16px;
+    }
+}

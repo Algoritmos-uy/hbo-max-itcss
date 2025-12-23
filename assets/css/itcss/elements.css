@@ -1,0 +1,19 @@
+/* ITCSS — ELEMENTS
+   Styles for bare HTML elements (body, p, headings, lists)
+*/
+
+body {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-family: "Raleway", sans-serif;
+    /* Evitar que el contenido quede bajo el menú fijo: espacio superior acorde al alto del menú */
+    padding-top: 72px;
+}
+
+p {
+    font-family: "Quicksand", sans-serif;
+}
+
+section {
+    scroll-margin-top: 80px;
+}

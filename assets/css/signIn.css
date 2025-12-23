@@ -1,0 +1,6 @@
+@import url("./itcss/main.css");
+
+/* Archivo de entrada para página de inicio de sesión.
+   Las reglas del componente login han sido movidas a itcss/components.css.
+   Mantén aquí sólo overrides específicos de página si los necesitas.
+*/

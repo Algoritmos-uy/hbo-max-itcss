@@ -1,0 +1,4 @@
+/* Archivo ahora redirige a la estructura ITCSS.
+   Para mantener compatibilidad con imports existentes, importamos el main ITCSS.
+*/
+@import url("./itcss/main.css");

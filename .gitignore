@@ -1,0 +1,63 @@
+# -------------------------------
+# .gitignore para proyecto web (HTML/CSS)
+# -------------------------------
+
+# Sistema / SO
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+.sublime-project
+.sublime-workspace
+
+# Node / package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / output
+/dist/
+build/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Test reports
+/test-results/
+
+# Python cache (por si acaso hay scripts)
+__pycache__/
+*.py[cod]
+
+# Cache / preprocessor
+.cache/
+.sass-cache/
+
+# Opcional: evitar subir imágenes o assets generados demasiado grandes
+# assets/images/generated/
+
+# End
